@@ -1,0 +1,290 @@
+/* Default desktop view (no change needed for large screens) */
+
+/* ============================= */
+/* 📱 Responsive for tablets */
+/* ============================= */
+/* Header layout */
+
+/* Mobile View */
+@media (max-width: 768px) {
+  /* Hamburger stays in normal flow at the right */
+  .hamburger {
+    display: flex; /* visible on mobile */
+    position: relative; /* reset if it was absolute */
+    margin-left: auto; /* push it to the far right */
+    top: 0;
+    right: 0;
+  }
+
+  nav {
+    display: none; /* Hidden by default on mobile */
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background-color: #111;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    gap: 15px;
+    width: 90%;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .get-in-touch-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 992px) {
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .get-in-touch-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .logo img {
+    height: 45px;
+  }
+
+  .carousel .content .info .title {
+    font-size: 24px;
+  }
+
+  .carousel .content .info .des {
+    font-size: 14px;
+  }
+}
+
+/* ============================= */
+/* 📱 Responsive for mobile phones */
+/* ============================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .logo {
+    position: absolute;
+    left: 20px; /* ✅ Move logo to the left */
+    top: 5px;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+
+  .get-in-touch-btn {
+    margin-top: 10px;
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  /* Carousel adjustments */
+  .carousel {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .carousel .content {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .carousel .content .image {
+    width: 100%;
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .carousel .content .info {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .carousel .content .info .title {
+    font-size: 22px;
+  }
+
+  .carousel .content .info .des {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .arrows {
+    bottom: 10px;
+  }
+}
+
+/* ============================= */
+/* 📱 Extra small devices */
+/* ============================= */
+@media (max-width: 480px) {
+  .logo img {
+    height: 35px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .get-in-touch-btn {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .carousel .content .info .title {
+    font-size: 18px;
+  }
+
+  .carousel .content .info .des {
+    font-size: 12px;
+  }
+
+  .carousel .arrows button {
+    font-size: 18px;
+    padding: 5px 10px;
+  }
+}
+
+/* About section start */
+/* 🟡 Responsive Design */
+
+/* Tablets (992px and below) */
+@media (max-width: 992px) {
+  .about-content {
+    padding: 60px 30px;
+  }
+
+  .about-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-content p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobiles (600px and below) */
+@media (max-width: 600px) {
+  .about-content {
+    padding: 40px 20px;
+    text-align: left;
+  }
+
+  .about-content h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .about-content p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    /* margin-left: 35px; */
+  }
+
+  .read-more-btn {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 0.95rem;
+    margin-top: 10px;
+  }
+}
+
+/* About section end */
+
+/* Testemonials section  */
+/* 🟡 Responsive Design */
+
+/* Tablets (768px and below) */
+@media (max-width: 992px) {
+  .section__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section__container h1 {
+    font-size: 2rem;
+  }
+
+  .section__card {
+    padding: 25px 15px;
+  }
+}
+
+/* Mobiles (600px and below) */
+@media (max-width: 600px) {
+  .section__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section__container {
+    padding: 60px 15px;
+  }
+
+  .section__container h1 {
+    font-size: 1.6rem;
+  }
+
+  .section__card {
+    padding: 20px;
+  }
+
+  .section__card img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* footer responsive */
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    text-align: center;
+  }
+
+  .footer-logo {
+    margin: 0 auto 20px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
